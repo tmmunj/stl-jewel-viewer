@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="ru">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,26 +15,30 @@
     }
   </script>
 </head>
+
 <body>
   <main class="layout">
     <section id="viewport" class="viewport"></section>
 
     <aside class="panel">
-      <h1>STL Просмотрщик</h1>
+      <header class="brand">
+        <img src="./img/logo.svg" alt="3D VIEW" />
+      </header>
 
-      <label class="file-btn">
-        Открыть STL
-        <input id="fileInput" type="file" accept=".stl,application/octet-stream,*/*" hidden />
-      </label>
-
-      <div class="controls">
-        <label class="checkbox">
-          <input id="gridInput" type="checkbox" checked />
-          Сетка (шаг 1 мм)
+      <div class="toolbar">
+        <label class="file-btn">
+          OPEN STL
+          <input id="fileInput" type="file" accept=".stl,application/octet-stream,*/*" hidden />
         </label>
-        <label class="checkbox">
+
+        <label class="icon-toggle" title="Подсветка проблемных рёбер">
           <input id="issuesInput" type="checkbox" checked />
-          Подсветка проблемных рёбер
+          <img src="./img/issues.svg" alt="Подсветка ошибок" />
+        </label>
+
+        <label class="icon-toggle" title="Сетка (шаг 1 мм)">
+          <input id="gridInput" type="checkbox" checked />
+          <img src="./img/grid.svg" alt="Сетка" />
         </label>
       </div>
 
@@ -63,4 +68,5 @@
 
   <script type="module" src="./js/main.js"></script>
 </body>
+
 </html>
